@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professor Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="dashboard-shell">
+    <aside class="sidebar">
+      <div class="brand-row">
+        <div class="brand-mark">P</div>
+        <div>
+          <h1>Prof. Pulse</h1>
+          <p>Instructor dashboard</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a class="nav-item active" href="#overview">Overview</a>
+        <a class="nav-item" href="#courses">Courses</a>
+        <a class="nav-item" href="#schedule">Schedule</a>
+        <a class="nav-item" href="#announcements">Announcements</a>
+        <a class="nav-item" href="#settings">Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <button id="themeToggle" class="btn-secondary">Toggle Dark</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h2>Welcome back, Professor Carter</h2>
+          <p>Last login: Today at 9:12 AM</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn-primary">New Announcement</button>
+          <div class="profile-card">
+            <img src="https://i.pravatar.cc/80?img=12" alt="Professor Carter" class="profile-avatar" />
+            <div class="profile-details">
+              <span>Professor Carter</span>
+              <small>Department Head</small>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="summary-grid" id="overview">
+        <div class="stat-card">
+          <span class="stat-label">Active Courses</span>
+          <h3 id="courseCount">0</h3>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Students Enrolled</span>
+          <h3 id="studentCount">0</h3>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Assignments Due</span>
+          <h3 id="assignmentCount">0</h3>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Messages</span>
+          <h3 id="messageCount">0</h3>
+        </div>
+      </section>
+
+      <section class="panel-grid">
+        <article class="panel card-large" id="courses">
+          <div class="panel-header">
+            <h3>Course overview</h3>
+            <input id="searchCourses" type="search" placeholder="Search courses" />
+          </div>
+          <div id="courseList" class="course-list"></div>
+        </article>
+
+        <article class="panel card-small" id="schedule">
+          <div class="panel-header">
+            <h3>Today’s schedule</h3>
+            <a href="#schedule" class="link-small">View all</a>
+          </div>
+          <ul id="scheduleList" class="schedule-list"></ul>
+        </article>
+
+        <article class="panel card-small" id="announcements">
+          <div class="panel-header">
+            <h3>Announcements</h3>
+            <a href="#announcements" class="link-small">See more</a>
+          </div>
+          <div id="announcementFeed" class="announcement-feed"></div>
+        </article>
+      </section>
+
+      <section class="feedback-panel" id="settings">
+        <div class="panel-header">
+          <h3>Quick actions</h3>
+        </div>
+        <div class="action-grid">
+          <button class="action-card">Grade submissions</button>
+          <button class="action-card">Publish syllabus</button>
+          <button class="action-card">Send reminder</button>
+          <button class="action-card">Review attendance</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
